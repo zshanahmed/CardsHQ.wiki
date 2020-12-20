@@ -1,1 +1,1 @@
-Welcome to the Team1_SELT2020 wiki!
+Welcome to the CardsHQ wiki!
