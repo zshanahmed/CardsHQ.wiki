@@ -23,14 +23,14 @@ For this sprint, we plan on getting these stories completed.
 - Commit messages need to be more comprehensive.
 - Meeting in person to resolve loopholes in code
 # Acceptance testing for the features
-![acceptance](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/FeatureTesting_sprint2.png)
+![acceptance](https://github.com/zshanahmed/CardsHQ/blob/main/images/FeatureTesting_sprint2.png?raw=true)
 
 # Code Coverage
-![coverage](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/code_coverage_sprint2.png)
+![coverage](https://github.com/zshanahmed/CardsHQ/blob/main/images/code_coverage_sprint2.png?raw=true)
 
 # MVP
-![board](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/board.png)
-![discard](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/discard_page.png)
+![board](https://github.com/zshanahmed/CardsHQ/blob/main/images/board.png?raw=true)
+![discard](https://github.com/zshanahmed/CardsHQ/blob/main/images/discard_page.png?raw=true)
 
 # Deployed Link
 [Heroku](https://fall2020-team01-sprint2.herokuapp.com/)
