@@ -56,7 +56,7 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Reset_feature.png?token=AQXGL4DM3HBDUDMLCCADFSS734CJS)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Trade_feature.png?token=AQXGL4G4NEDYA3RK2IJNYX2734CL2)
 # Code Coverage
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/codeCoverage-sp3.png?token=AQXGL4ECWSKODG6Y5VYGALC734C3K)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/codeCoverage-sp3.png?raw=true)
 
 # MVP
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/signup-form.png?token=AQXGL4AXKIA335QHB473UDK734CRS)
