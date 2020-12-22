@@ -59,13 +59,14 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://github.com/zshanahmed/CardsHQ/blob/main/images/codeCoverage-sp3.png?raw=true)
 
 # MVP
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/signup-form.png?token=AQXGL4AXKIA335QHB473UDK734CRS)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmation.png?token=AQXGL4DZPQXEGXMF4UL4H7C734CXY)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmed.png?token=AQXGL4GGV6MKICZW7EYXMOS734CXI)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-index.png?token=AQXGL4APENXFN7EQMVW7OHC734CTW)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/create-room.png?token=AQXGL4GV36AK6JNRHTRGDWS734C2I)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-show.png?token=AQXGL4HAL7UI7ZFPD6AREDS734CS6)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/pusher-popup.png?token=AQXGL4HUVY2V4VQGNLJFIRC734CU6)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/trade-feature.png?token=AQXGL4G3QANZPUU3CK5ZNU2734CRC)
+![](https://raw.githubusercontent.com/zshanahmed/CardsHQ/main/images/signup-form.png)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/email-confirmation.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/email-confirmed.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/room-index.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/create-room.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/room-show.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/pusher-popup.png?raw=true)
+![](https://github.com/zshanahmed/CardsHQ/blob/main/images/trade-feature.png?raw=true)
+
 # Heroku app
 [heroku app](https://fall2020-team01-sprint3.herokuapp.com/)
